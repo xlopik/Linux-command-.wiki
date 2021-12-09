@@ -227,7 +227,15 @@ root@dgm:~#
 https://routerus.com/netcat-nc-command-with-examples/
 
 
-curl, wget -  работа с URL страницами. для конектов к серву по разным протоколам с синтткс  урл. wget -b -o ~/wget.log http://ftp.gnu.org/gnu/wget/wget-1.5.3.tar.gz  -
+curl-для конектов к серву по разным протоколам с синткс  урл Libcurl либа для курла (апи)
+StringIO и BytesIO из import io временные файлы, которые не нужно постоянно хранить на диске, можно использовать в памяти, надо закрыть освобожденное пространство памяти вовремя после использования . (читаь из оп быстрее чем открывать файл с хд)
+curl -w "%{time_total}\n" -o /dev/null -s www.test.com  - общее время, которое потребовалось для успешного выполнения запроса
+https://qastack.ru/programming/18215389/how-do-i-measure-request-and-response-times-at-once-using-curl
+https://mcs.mail.ru/blog/10-komand-curl-kotorye-vam-sleduet-znat
+https://habr.com/ru/company/ruvds/blog/568614/
+
+
+ wget -  работа с URL страницами. для конектов к серву по разным протоколам с синтткс  урл. wget -b -o ~/wget.log http://ftp.gnu.org/gnu/wget/wget-1.5.3.tar.gz  -
 
 
 time сколько времени требуется для выполнения данной команды
