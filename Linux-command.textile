@@ -27,7 +27,7 @@ root@digmath:~# du -h ~/qqq.py
 4.0K    /root/qqq.py
 root@digmath:~#
 
-df  к  файловой системе.
+df  к  файловой системе.df  -i - сколько inode дескрипторов использовано для файловой системы
 root@dgm:~# df -h 
 Filesystem      Size  Used Avail Use% Mounted on
 udev            986M     0  986M   0% /dev
@@ -130,7 +130,7 @@ lsof -i TCP:22
  lsof -i TCP:1-1024
  запущенные процессы на определенном порту
 # lsof -i -u^root
-Исключение пользователей
+Исключение пользователей окрытых файлов
 # lsof -i
 всех сетевых подключений
 
