@@ -76,6 +76,13 @@ tail -f -s 5 /var/log/syslog выводит  каждые 5 сек актуал�
 top / htop - просмотр процессов  / тоже но удобнее, с упр. мышкой (F2 потом serland process threads и др настройки.)
  
 watch watch -d free -m вывод команд на экран. (2 сек.опрос можно увеличить.)
+last - последнии входы в систему
+root@dgm:/var/log# last | head -n 4
+root     pts/3        31.173.83.162    Sat Dec 25 22:27 - 22:27  (00:00)
+root     pts/2        109.63.195.105   Sat Dec 25 22:26   still logged in
+root     pts/1        109.63.195.105   Sat Dec 25 19:52   still logged in
+root     pts/2        109.63.195.105   Sat Dec 25 14:33 - 14:40  (00:07)
+root@dgm:/var/log#
 
 
 rsync  -avz  --delete /root/sisi/ /root/lol   удалит в приемнике файлы кот. не в источнке. передается то, что только из изменено
