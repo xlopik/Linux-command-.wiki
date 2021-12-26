@@ -41,6 +41,11 @@ root@dgm:~#
 https://rtfm.co.ua/unix-df-i-du-raznye-znacheniya/
 awk - для обработки и фильтрации текста
 
+logrotate - для автоматизации обработки журнало, кнфг - /etc/logrotate.conf
+https://losst.ru/nastrojka-logrotate
+https://max-ko.ru/33-logi-v-linux-1.html
+
+
 root@dgm:~# cat virt-sysprep-firstboot.log | grep  -P '^(\w){7} ' | awk '{print $1 "|" $2}'
 Scripts|dir:
 Removed|/etc/systemd/system/sshd.service.
