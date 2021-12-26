@@ -85,6 +85,17 @@ root     pts/2        109.63.195.105   Sat Dec 25 14:33 - 14:40  (00:07)
 root@dgm:/var/log#
 
 
+journalctl -u python_demo_service.service --since today | tail -n 2  - глянуть логи сервисиа за сегодня 
+journalctl /usr/bin/docker - логи процесса
+ journalctl -p err -b | tail -  фильтрации по уровню ошибки
+journalctl -n 20 недавние события 
+лог journalctl пишутся сообщения при старте сервисов, а также различные системные сообщения.
+
+
+rsyslog - сервис для управления логами конфиг /etc/rsyslog.conf , есть правила сортировки: источник и приоритет, затем действие.*.* - это вообще все .Тут есть кактегории и уровни логов.сообщения, со всеми уровнями.
+https://www.dmosk.ru/miniinstruktions.php?mini=rsyslog
+https://losst.ru/nastrojka-rsyslog-v-linux
+
 rsync  -avz  --delete /root/sisi/ /root/lol   удалит в приемнике файлы кот. не в источнке. передается то, что только из изменено
 https://losst.ru/rsync-primery-sinhronizatsii
 
