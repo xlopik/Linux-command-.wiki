@@ -89,6 +89,7 @@ root     pts/1        109.63.195.105   Sat Dec 25 19:52   still logged in
 root     pts/2        109.63.195.105   Sat Dec 25 14:33 - 14:40  (00:07)
 root@dgm:/var/log#
 
+bind  - DNS сервер настройки в  статье https://www.k-max.name/linux/howto-dns-server-bind/
 
 journalctl -u python_demo_service.service --since today | tail -n 2  - глянуть логи сервисиа за сегодня 
 journalctl /usr/bin/docker - логи процесса
