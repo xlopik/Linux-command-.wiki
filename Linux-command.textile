@@ -18,6 +18,8 @@ http://espressocode.top/zgrep-command-in-linux-with-examples/
 root@хзхз:~# grep .ru ~/y.y
 test@mail.rugfhgfhgfhfg
 grep - c - вывод кол-ва повтор строк -v исключить из поиска фразу.
+grep -P -n '^.{120,200}$' tt  - ищим стороки в диапазоне кол-ва символов и потом ищем
+wc -L - максимальное число символов в строке
 
 
 
