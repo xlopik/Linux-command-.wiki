@@ -193,11 +193,15 @@ crontab -e отредактировать файл /etc/crontab с распис�
 
 date - для работы с датой и временем
 
-touch содание файла.
+touch создание файла.
 
 mount - ?
 
-iostat / iotop / - ?
+iostat -х параметры ввода и вывода данных на диск, скорость записи и чтения данных (раздел)
+https://russianblogs.com/article/6318634594/
+https://losst.ru/opisanie-iostat-linux
+
+iotop -p пид процесс  отображает загрузку диска процессами
 
 vmstat - инфо об использовании памяти, дисков, процессора.
 root@dgm:~# vmstat 
