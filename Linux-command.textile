@@ -63,7 +63,7 @@ root@dgm:~# wc -l qqq.py
 root@dgm:~#
 
 
-find -  для поиска файлов и каталогов 
+find -  для поиска файлов и каталогов удаления
 root@dgm:~# find -user root  -name "*.py" -and -size +1k
 ./qqq.py
 ./gjgh.py
@@ -74,6 +74,17 @@ find / -name qqq.py
 /var/www/www-root/data/root/qqq.py
 /var/www/www-root/data/var/qqq.py
 root@dgm:~#
+
+root@dgm:~/sbcloud# find . -name "lol*"
+./lol45435344353
+./lol4
+./lol
+./lol4543534
+./lol454353443535555555555555555555
+
+root@dgm:~/sbcloud# find . -name "lol*" -delete
+root@dgm:~/sbcloud# ll
+
 https://losst.ru/komanda-find-v-linux
 
 head -n 10 первые 10 строк
