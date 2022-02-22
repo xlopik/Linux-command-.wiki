@@ -61,7 +61,8 @@ wc - кол-во строк в обекте
 root@dgm:~# wc -l qqq.py
 95 qqq.py
 root@dgm:~#
-
+chmod опции права /путь/к/файлу  - редактор права https://losst.ru/komanda-chmod-linux 
+chmod g+x lol7 - даем права на исполнение лол7 группе
 
 find -  для поиска файлов и каталогов удаления
 root@dgm:~# find -user root  -name "*.py" -and -size +1k
