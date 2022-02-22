@@ -115,9 +115,45 @@ journalctl -n 20 недавние события
 rsyslog - сервис для управления логами конфиг /etc/rsyslog.conf , есть правила сортировки: источник и приоритет, затем действие.*.* - это вообще все .Тут есть кактегории и уровни логов.сообщения, со всеми уровнями.
 https://www.dmosk.ru/miniinstruktions.php?mini=rsyslog
 https://losst.ru/nastrojka-rsyslog-v-linux
-
+------------------------------------------------------------------------------------------------------------------------------------------------------
 rsync  -avz  --delete /root/sisi/ /root/lol   удалит в приемнике файлы кот. не в источнке. передается то, что только из изменено
 https://losst.ru/rsync-primery-sinhronizatsii
+Между хостами
+naagapov@pd11-zabbixproxy-06:~/test$ ll
+total 8
+drwxrwxr-x 2 naagapov naagapov 4096 Feb 22 12:51 ./
+drwxr-xr-x 5 naagapov naagapov 4096 Feb 22 12:59 ../
+-rw-rw-r-- 1 naagapov naagapov    0 Feb 22 12:51 1
+-rw-rw-r-- 1 naagapov naagapov    0 Feb 22 12:51 2
+-rw-rw-r-- 1 naagapov naagapov    0 Feb 22 12:51 3
+-rw-rw-r-- 1 naagapov naagapov    0 Feb 22 12:51 4
+-rw-rw-r-- 1 naagapov naagapov    0 Feb 22 12:51 5
+-rw-rw-r-- 1 naagapov naagapov    0 Feb 22 12:51 6
+-rw-rw-r-- 1 naagapov naagapov    0 Feb 22 12:49 7
+naagapov@pd11-zabbixproxy-06:~/test$
+
+Пишем рсинк:
+naagapov@pd11-zabbixproxy-06:~$ rsync -avz ./test 10.0.244.12:~/test
+sending incremental file list
+test/
+test/1
+test/2
+test/3
+test/4
+test/5
+test/6
+test/7
+sent 427 bytes  received 153 bytes  1,160.00 bytes/sec
+total size is 0  speedup is 0.00
+naagapov@pd11-zabbixproxy-06:~$
+
+Заходим на 10.0.244.12
+
+И видим там все эти файлы
+
+
+------------------------------------------------------------------------------------------------------------------------------------------------------
+
 
 scp - удаленное копирование между тачками локальная-удаленyая и наоборот
   $  scp -P 1616 8800jj 8883434 8884 root@194.67.91.196:/root/66 - без ключа
